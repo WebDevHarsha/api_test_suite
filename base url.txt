@@ -1,0 +1,7 @@
+https://jsonplaceholder.typicode.com/posts
+
+newman run collection.json --reporters cli,html --reporter-html-export report.html
+
+
+docker build -t newman-container .
+docker run --rm -v ${PWD}:/etc/newman newman-container
