@@ -1,0 +1,7 @@
+version: "3.8"
+services:
+  newman:
+    build: ./newman
+    container_name: newman-tests
+    volumes:
+      - ./reports:/etc/newman/reports
